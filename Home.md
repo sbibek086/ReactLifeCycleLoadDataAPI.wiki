@@ -1,1 +1,2 @@
 Welcome to the ReactLifeCycleLoadDataAPI wiki!
+This app loads Postman dummy data using API and also can update the input data ie. userfields like username, address to database and then update it in the frontend too.
